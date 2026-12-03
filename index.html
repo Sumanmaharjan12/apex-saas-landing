@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VortexAI — Next-Gen Intelligence for Modern Teams</title>
+  <meta name="description" content="Empowering forward-thinking companies with AI-driven workflows, real-time analytics, and futuristic automation.">
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0B0F19',
+              950: '#05070D'
+            },
+            violet: {
+              600: '#7C3AED',
+              500: '#8B5CF6',
+              400: '#A78BFA'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <!-- Framer Motion -->
+  <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+  <!-- React 18 & ReactDOM -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 dark:bg-navy-950 text-slate-900 dark:text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-violet-500 selection:text-white">
+  <div id="root"></div>
+  
+  <!-- Babel for JSX in browser -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+  <!-- App scripts -->
+  <script type="text/babel" src="components/Navbar.js"></script>
+  <script type="text/babel" src="components/Hero.js"></script>
+  <script type="text/babel" src="components/LogoMarquee.js"></script>
+  <script type="text/babel" src="components/Features.js"></script>
+  <script type="text/babel" src="components/HowItWorks.js"></script>
+  <script type="text/babel" src="components/Showcase.js"></script>
+  <script type="text/babel" src="components/Stats.js"></script>
+  <script type="text/babel" src="components/Testimonials.js"></script>
+  <script type="text/babel" src="components/Pricing.js"></script>
+  <script type="text/babel" src="components/FAQ.js"></script>
+  <script type="text/babel" src="components/CtaBanner.js"></script>
+  <script type="text/babel" src="components/Footer.js"></script>
+  <script type="text/babel" src="app.js"></script>
+</body>
+</html>
