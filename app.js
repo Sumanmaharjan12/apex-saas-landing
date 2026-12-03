@@ -50,6 +50,7 @@ function App() {
         <Showcase />
         <Stats />
         <Testimonials />
+        <SuccessStories />
         <Pricing />
         <FAQ />
         <CtaBanner />
